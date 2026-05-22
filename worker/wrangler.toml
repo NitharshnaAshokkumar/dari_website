@@ -1,0 +1,23 @@
+name = "dari-ai-worker"
+main = "src/index.ts"
+compatibility_date = "2024-04-05"
+
+# R2 Binding
+[[r2_buckets]]
+binding = "STORAGE"
+bucket_name = "dari-ai-storage"
+preview_bucket_name = "dari-ai-storage-preview"
+
+# D1 Binding
+[[d1_databases]]
+binding = "DB"
+database_name = "dari-ai-db"
+database_id = "YOUR_D1_DATABASE_ID"
+preview_database_id = "DB"
+
+# Environment Variables (replace in production with wrangler secret put)
+[vars]
+JWT_SECRET = "super-secret-jwt-key-for-local-dev"
+FRONTEND_URL = "http://localhost:5173"
+GOOGLE_CLIENT_ID = "184733001604-c96ukbmgkegk3gt38egun0i1avo5lgpd.apps.googleusercontent.com"
+GOOGLE_CLIENT_SECRET = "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"
